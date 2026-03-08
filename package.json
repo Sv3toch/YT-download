@@ -1,0 +1,14 @@
+{
+  "name": "youtube-downloader-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-all": "pnpm install -r",
+    "server": "node server/index.js",
+    "client": "pnpm --prefix you-pars dev",
+    "dev": "concurrently \"pnpm run server\" \"pnpm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
